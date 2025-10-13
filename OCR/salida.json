@@ -1,0 +1,794 @@
+[
+  {
+    "word": "XXXVII",
+    "left": 315,
+    "top": 90,
+    "width": 136,
+    "height": 26,
+    "confidence": 0
+  },
+  {
+    "word": "TEXTO",
+    "left": 290,
+    "top": 198,
+    "width": 129,
+    "height": 22,
+    "confidence": 0
+  },
+  {
+    "word": "1",
+    "left": 448,
+    "top": 197,
+    "width": 19,
+    "height": 22,
+    "confidence": 0
+  },
+  {
+    "word": "LIGERAMENTE.",
+    "left": 130,
+    "top": 276,
+    "width": 253,
+    "height": 24,
+    "confidence": 0
+  },
+  {
+    "word": "Á",
+    "left": 399,
+    "top": 265,
+    "width": 26,
+    "height": 34,
+    "confidence": 0
+  },
+  {
+    "word": "LA",
+    "left": 441,
+    "top": 275,
+    "width": 40,
+    "height": 23,
+    "confidence": 0
+  },
+  {
+    "word": "LIGERA.",
+    "left": 497,
+    "top": 275,
+    "width": 135,
+    "height": 24,
+    "confidence": 0
+  },
+  {
+    "word": "Ligeramente",
+    "left": 78,
+    "top": 339,
+    "width": 239,
+    "height": 70,
+    "confidence": 0
+  },
+  {
+    "word": "enuncia",
+    "left": 341,
+    "top": 364,
+    "width": 129,
+    "height": 33,
+    "confidence": 0
+  },
+  {
+    "word": "una",
+    "left": 492,
+    "top": 376,
+    "width": 61,
+    "height": 21,
+    "confidence": 0
+  },
+  {
+    "word": "simple",
+    "left": 569,
+    "top": 364,
+    "width": 110,
+    "height": 45,
+    "confidence": 0
+  },
+  {
+    "word": "modificacion",
+    "left": 77,
+    "top": 412,
+    "width": 216,
+    "height": 33,
+    "confidence": 0
+  },
+  {
+    "word": "del",
+    "left": 312,
+    "top": 413,
+    "width": 48,
+    "height": 32,
+    "confidence": 0
+  },
+  {
+    "word": "modo",
+    "left": 379,
+    "top": 413,
+    "width": 95,
+    "height": 32,
+    "confidence": 0
+  },
+  {
+    "word": "con",
+    "left": 488,
+    "top": 424,
+    "width": 62,
+    "height": 34,
+    "confidence": 0
+  },
+  {
+    "word": "que",
+    "left": 564,
+    "top": 424,
+    "width": 59,
+    "height": 31,
+    "confidence": 0
+  },
+  {
+    "word": "las",
+    "left": 636,
+    "top": 413,
+    "width": 43,
+    "height": 32,
+    "confidence": 0
+  },
+  {
+    "word": "cosas",
+    "left": 77,
+    "top": 474,
+    "width": 84,
+    "height": 20,
+    "confidence": 0
+  },
+  {
+    "word": "son",
+    "left": 180,
+    "top": 473,
+    "width": 56,
+    "height": 21,
+    "confidence": 0
+  },
+  {
+    "word": "ó",
+    "left": 255,
+    "top": 462,
+    "width": 20,
+    "height": 32,
+    "confidence": 0
+  },
+  {
+    "word": "deben",
+    "left": 293,
+    "top": 462,
+    "width": 97,
+    "height": 31,
+    "confidence": 0
+  },
+  {
+    "word": "ser.",
+    "left": 414,
+    "top": 473,
+    "width": 55,
+    "height": 20,
+    "confidence": 0
+  },
+  {
+    "word": "Á",
+    "left": 492,
+    "top": 460,
+    "width": 14,
+    "height": 33,
+    "confidence": 0
+  },
+  {
+    "word": "la",
+    "left": 539,
+    "top": 461,
+    "width": 29,
+    "height": 32,
+    "confidence": 0
+  },
+  {
+    "word": "ligera",
+    "left": 585,
+    "top": 461,
+    "width": 95,
+    "height": 44,
+    "confidence": 0
+  },
+  {
+    "word": "designa",
+    "left": 77,
+    "top": 511,
+    "width": 123,
+    "height": 44,
+    "confidence": 0
+  },
+  {
+    "word": "una",
+    "left": 219,
+    "top": 522,
+    "width": 60,
+    "height": 21,
+    "confidence": 0
+  },
+  {
+    "word": "costumbre",
+    "left": 297,
+    "top": 510,
+    "width": 174,
+    "height": 33,
+    "confidence": 0
+  },
+  {
+    "word": "diferente",
+    "left": 486,
+    "top": 508,
+    "width": 143,
+    "height": 34,
+    "confidence": 0
+  },
+  {
+    "word": "de",
+    "left": 643,
+    "top": 511,
+    "width": 38,
+    "height": 31,
+    "confidence": 0
+  },
+  {
+    "word": "la",
+    "left": 75,
+    "top": 559,
+    "width": 29,
+    "height": 32,
+    "confidence": 0
+  },
+  {
+    "word": "que",
+    "left": 126,
+    "top": 571,
+    "width": 59,
+    "height": 31,
+    "confidence": 0
+  },
+  {
+    "word": "tienen",
+    "left": 206,
+    "top": 559,
+    "width": 100,
+    "height": 31,
+    "confidence": 0
+  },
+  {
+    "word": "las",
+    "left": 329,
+    "top": 559,
+    "width": 43,
+    "height": 31,
+    "confidence": 0
+  },
+  {
+    "word": "cosas",
+    "left": 393,
+    "top": 569,
+    "width": 86,
+    "height": 21,
+    "confidence": 0
+  },
+  {
+    "word": "en",
+    "left": 495,
+    "top": 569,
+    "width": 38,
+    "height": 21,
+    "confidence": 0
+  },
+  {
+    "word": "el",
+    "left": 553,
+    "top": 558,
+    "width": 28,
+    "height": 31,
+    "confidence": 0
+  },
+  {
+    "word": "esta-",
+    "left": 603,
+    "top": 567,
+    "width": 75,
+    "height": 23,
+    "confidence": 0
+  },
+  {
+    "word": "do",
+    "left": 77,
+    "top": 607,
+    "width": 41,
+    "height": 32,
+    "confidence": 0
+  },
+  {
+    "word": "natural.",
+    "left": 134,
+    "top": 607,
+    "width": 125,
+    "height": 31,
+    "confidence": 0
+  },
+  {
+    "word": "El",
+    "left": 270,
+    "top": 605,
+    "width": 41,
+    "height": 31,
+    "confidence": 0
+  },
+  {
+    "word": "adverbio",
+    "left": 330,
+    "top": 605,
+    "width": 148,
+    "height": 32,
+    "confidence": 0
+  },
+  {
+    "word": "denota",
+    "left": 496,
+    "top": 606,
+    "width": 111,
+    "height": 31,
+    "confidence": 0
+  },
+  {
+    "word": "una",
+    "left": 620,
+    "top": 618,
+    "width": 61,
+    "height": 21,
+    "confidence": 0
+  },
+  {
+    "word": "particularidad",
+    "left": 77,
+    "top": 653,
+    "width": 249,
+    "height": 45,
+    "confidence": 0
+  },
+  {
+    "word": ",",
+    "left": 320,
+    "top": 647,
+    "width": 15,
+    "height": 55,
+    "confidence": 0
+  },
+  {
+    "word": "y",
+    "left": 346,
+    "top": 665,
+    "width": 22,
+    "height": 33,
+    "confidence": 0
+  },
+  {
+    "word": "la",
+    "left": 381,
+    "top": 653,
+    "width": 29,
+    "height": 32,
+    "confidence": 0
+  },
+  {
+    "word": "frase",
+    "left": 433,
+    "top": 651,
+    "width": 74,
+    "height": 35,
+    "confidence": 0
+  },
+  {
+    "word": "adverbial",
+    "left": 525,
+    "top": 654,
+    "width": 155,
+    "height": 32,
+    "confidence": 0
+  },
+  {
+    "word": "una",
+    "left": 76,
+    "top": 713,
+    "width": 60,
+    "height": 21,
+    "confidence": 0
+  },
+  {
+    "word": "singularidad.",
+    "left": 155,
+    "top": 701,
+    "width": 214,
+    "height": 46,
+    "confidence": 0
+  },
+  {
+    "word": "El",
+    "left": 394,
+    "top": 700,
+    "width": 42,
+    "height": 33,
+    "confidence": 0
+  },
+  {
+    "word": "primero",
+    "left": 458,
+    "top": 702,
+    "width": 135,
+    "height": 44,
+    "confidence": 0
+  },
+  {
+    "word": "atri-",
+    "left": 611,
+    "top": 703,
+    "width": 70,
+    "height": 31,
+    "confidence": 0
+  },
+  {
+    "word": "buye:",
+    "left": 76,
+    "top": 751,
+    "width": 89,
+    "height": 44,
+    "confidence": 0
+  },
+  {
+    "word": "la",
+    "left": 176,
+    "top": 752,
+    "width": 29,
+    "height": 31,
+    "confidence": 0
+  },
+  {
+    "word": "ligereza;",
+    "left": 222,
+    "top": 751,
+    "width": 145,
+    "height": 44,
+    "confidence": 0
+  },
+  {
+    "word": "la",
+    "left": 381,
+    "top": 751,
+    "width": 29,
+    "height": 31,
+    "confidence": 0
+  },
+  {
+    "word": "otra",
+    "left": 428,
+    "top": 759,
+    "width": 66,
+    "height": 24,
+    "confidence": 0
+  },
+  {
+    "word": "un",
+    "left": 511,
+    "top": 762,
+    "width": 44,
+    "height": 21,
+    "confidence": 0
+  },
+  {
+    "word": "carác-",
+    "left": 578,
+    "top": 750,
+    "width": 101,
+    "height": 34,
+    "confidence": 0
+  },
+  {
+    "word": "ter,",
+    "left": 77,
+    "top": 808,
+    "width": 61,
+    "height": 31,
+    "confidence": 0
+  },
+  {
+    "word": "un",
+    "left": 162,
+    "top": 810,
+    "width": 43,
+    "height": 21,
+    "confidence": 0
+  },
+  {
+    "word": "ayre,",
+    "left": 223,
+    "top": 811,
+    "width": 87,
+    "height": 32,
+    "confidence": 0
+  },
+  {
+    "word": "una",
+    "left": 330,
+    "top": 810,
+    "width": 61,
+    "height": 21,
+    "confidence": 0
+  },
+  {
+    "word": "forma",
+    "left": 409,
+    "top": 797,
+    "width": 98,
+    "height": 34,
+    "confidence": 0
+  },
+  {
+    "word": "de",
+    "left": 526,
+    "top": 800,
+    "width": 38,
+    "height": 31,
+    "confidence": 0
+  },
+  {
+    "word": "ligere-",
+    "left": 579,
+    "top": 799,
+    "width": 102,
+    "height": 44,
+    "confidence": 0
+  },
+  {
+    "word": "za",
+    "left": 77,
+    "top": 860,
+    "width": 36,
+    "height": 19,
+    "confidence": 0
+  },
+  {
+    "word": "notable",
+    "left": 132,
+    "top": 847,
+    "width": 122,
+    "height": 33,
+    "confidence": 0
+  },
+  {
+    "word": "y",
+    "left": 263,
+    "top": 859,
+    "width": 23,
+    "height": 32,
+    "confidence": 0
+  },
+  {
+    "word": "distintiva.",
+    "left": 299,
+    "top": 847,
+    "width": 165,
+    "height": 31,
+    "confidence": 0
+  },
+  {
+    "word": "Soldados",
+    "left": 474,
+    "top": 847,
+    "width": 149,
+    "height": 32,
+    "confidence": 0
+  },
+  {
+    "word": "ar-",
+    "left": 636,
+    "top": 859,
+    "width": 45,
+    "height": 20,
+    "confidence": 0
+  },
+  {
+    "word": "mados",
+    "left": 77,
+    "top": 896,
+    "width": 106,
+    "height": 32,
+    "confidence": 0
+  },
+  {
+    "word": "ligeramente",
+    "left": 201,
+    "top": 896,
+    "width": 196,
+    "height": 44,
+    "confidence": 0
+  },
+  {
+    "word": "tienen",
+    "left": 420,
+    "top": 895,
+    "width": 101,
+    "height": 32,
+    "confidence": 0
+  },
+  {
+    "word": "armas",
+    "left": 541,
+    "top": 907,
+    "width": 97,
+    "height": 21,
+    "confidence": 0
+  },
+  {
+    "word": "y",
+    "left": 658,
+    "top": 909,
+    "width": 23,
+    "height": 31,
+    "confidence": 0
+  },
+  {
+    "word": "vestidos",
+    "left": 77,
+    "top": 944,
+    "width": 134,
+    "height": 33,
+    "confidence": 0
+  },
+  {
+    "word": "que",
+    "left": 232,
+    "top": 956,
+    "width": 59,
+    "height": 31,
+    "confidence": 0
+  },
+  {
+    "word": "no",
+    "left": 309,
+    "top": 956,
+    "width": 42,
+    "height": 20,
+    "confidence": 0
+  },
+  {
+    "word": "los",
+    "left": 370,
+    "top": 944,
+    "width": 46,
+    "height": 32,
+    "confidence": 0
+  },
+  {
+    "word": "cargan.",
+    "left": 438,
+    "top": 955,
+    "width": 121,
+    "height": 34,
+    "confidence": 0
+  },
+  {
+    "word": "Solda-",
+    "left": 577,
+    "top": 943,
+    "width": 104,
+    "height": 34,
+    "confidence": 0
+  },
+  {
+    "word": "dos",
+    "left": 77,
+    "top": 993,
+    "width": 56,
+    "height": 32,
+    "confidence": 0
+  },
+  {
+    "word": "armados",
+    "left": 154,
+    "top": 993,
+    "width": 139,
+    "height": 32,
+    "confidence": 0
+  },
+  {
+    "word": "á",
+    "left": 302,
+    "top": 988,
+    "width": 19,
+    "height": 53,
+    "confidence": 0
+  },
+  {
+    "word": "la",
+    "left": 348,
+    "top": 993,
+    "width": 29,
+    "height": 31,
+    "confidence": 0
+  },
+  {
+    "word": "ligera",
+    "left": 391,
+    "top": 992,
+    "width": 94,
+    "height": 45,
+    "confidence": 0
+  },
+  {
+    "word": "tienen",
+    "left": 507,
+    "top": 993,
+    "width": 99,
+    "height": 32,
+    "confidence": 0
+  },
+  {
+    "word": "una",
+    "left": 620,
+    "top": 1004,
+    "width": 60,
+    "height": 21,
+    "confidence": 0
+  },
+  {
+    "word": "armadura",
+    "left": 77,
+    "top": 1042,
+    "width": 158,
+    "height": 31,
+    "confidence": 0
+  },
+  {
+    "word": "particular",
+    "left": 252,
+    "top": 1040,
+    "width": 162,
+    "height": 44,
+    "confidence": 0
+  },
+  {
+    "word": "que",
+    "left": 428,
+    "top": 1053,
+    "width": 59,
+    "height": 31,
+    "confidence": 0
+  },
+  {
+    "word": "los",
+    "left": 506,
+    "top": 1041,
+    "width": 47,
+    "height": 32,
+    "confidence": 0
+  },
+  {
+    "word": "distin-",
+    "left": 572,
+    "top": 1040,
+    "width": 107,
+    "height": 32,
+    "confidence": 0
+  },
+  {
+    "word": "gue.",
+    "left": 77,
+    "top": 1100,
+    "width": 67,
+    "height": 33,
+    "confidence": 0
+  }
+]
